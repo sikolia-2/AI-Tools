@@ -240,6 +240,7 @@ Here's a comprehensive list of AI tools:
 **Learning Resources:**  
 - [ElevenLabs Blog](https://elevenlabs.io/blog)  
 - [ElevenLabs Help Center](https://help.elevenlabs.io/)  
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 **Rating:** *****
 
 ---
